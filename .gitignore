@@ -1,0 +1,19 @@
+# Million Playlist Dataset — slice JSON is huge; obtain locally, do not commit
+spotify_million_playlist_dataset/data/*.json
+
+# Generated experiment artifacts
+spotify_parallel_knn/**/checkpoints/
+spotify_parallel_knn/**/outputs/
+spotify_parallel_knn/outputs/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Slurm logs (often created next to run.sh)
+*.out
+*.err
+
+# OS
+.DS_Store
